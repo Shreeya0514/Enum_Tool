@@ -1,0 +1,79 @@
+{
+  "target": "example.com",
+  "ip": "23.215.0.136",
+  "ports": [
+    {
+      "port": 443,
+      "open": true,
+      "banner": null
+    },
+    {
+      "port": 80,
+      "open": true,
+      "banner": "HTTP/1.0 400 Bad Request\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 312\r\nExpires: Sun, 24 Aug 2025 15:32:00 GMT\r\nDate: Sun, 24 Aug 2025 15:32:00 GMT\r\nConnection: close"
+    },
+    {
+      "port": 22,
+      "open": false
+    },
+    {
+      "port": 21,
+      "open": true,
+      "banner": null
+    }
+  ],
+  "dns": {
+    "A": [
+      "23.192.228.84",
+      "23.192.228.80",
+      "23.220.75.245",
+      "23.220.75.232",
+      "23.215.0.138",
+      "23.215.0.136"
+    ],
+    "NS": [
+      "b.iana-servers.net.",
+      "a.iana-servers.net."
+    ],
+    "MX": [
+      "0 ."
+    ],
+    "TXT": [
+      "\"v=spf1 -all\"",
+      "\"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9\""
+    ]
+  },
+  "subdomains": [
+    {
+      "subdomain": "www.example.com",
+      "ip": "49.44.194.139"
+    }
+  ],
+  "http": [
+    {
+      "url": "http://www.example.com",
+      "status_code": 200,
+      "title": "Example Domain",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Content-Type": "text/html",
+        "ETag": "\"84238dfc8092e5d9c0dac8ef93371a07:1736799080.121134\"",
+        "Last-Modified": "Mon, 13 Jan 2025 20:11:20 GMT",
+        "Vary": "Accept-Encoding",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "max-age=2463",
+        "Date": "Sun, 24 Aug 2025 15:32:10 GMT",
+        "Content-Length": "648",
+        "Connection": "keep-alive"
+      }
+    }
+  ],
+  "snmp": {
+    "error": "No SNMP response received before timeout"
+  },
+  "smb": {
+    "status": "failed",
+    "shares": [],
+    "error": "timed out"
+  }
+}
